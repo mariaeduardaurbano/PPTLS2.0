@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Silkscreen:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Space Mono", monospace;
+  overflow: hidden;
+  min-height: 100vh;
+  color: #e8e0d0;
+
+  background-color: #1a1714;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 31px,
+      rgba(255, 255, 255, 0.025) 31px,
+      rgba(255, 255, 255, 0.025) 32px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 31px,
+      rgba(255, 255, 255, 0.025) 31px,
+      rgba(255, 255, 255, 0.025) 32px
+    );
+}
+
+/* BOTÕES */
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: "Space Mono", monospace;
+  transition: 0.15s;
+  image-rendering: pixelated;
+}
+
+/* INPUTS */
+
+input {
+  font-family: "Space Mono", monospace;
+  outline: none;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 3px 3px 0 #5c4a32;
+  }
+  50% {
+    box-shadow: 3px 3px 0 #c8a96e;
+  }
+  100% {
+    box-shadow: 3px 3px 0 #5c4a32;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+/* SCANLINE GLOBAL */
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(200, 169, 110, 0.04),
+    transparent
+  );
+  pointer-events: none;
+  animation: scanline 6s linear infinite;
+  z-index: 9999;
+}

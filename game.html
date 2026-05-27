@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Partida | Cardverse</title>
+
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/game.css" />
+  </head>
+
+  <body>
+    <!-- HUD -->
+
+    <header class="top-hud">
+      <div class="player-profile">
+        <img
+          src=""
+          alt="Avatar do jogador"
+          id="playerAvatar"
+          class="player-avatar"
+        />
+
+        <div class="player-info">
+          <h2 id="playerName">Jogador</h2>
+
+          <p>Player</p>
+        </div>
+      </div>
+      <div class="round-box">
+        Rodada:
+        <span id="roundNumber">1</span>/4
+      </div>
+
+      <div class="logo-mini">Tá na mão</div>
+
+      <div class="score-board">
+        <div class="player-score">
+          <span>Você</span>
+          <p id="playerScore">0</p>
+        </div>
+
+        <div class="bot-score">
+          <span>Robô</span>
+          <p id="botScore">0</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ROBÔ -->
+
+    <section class="enemy-area">
+      <div class="enemy-profile">
+        <img src="./images/bot-avatar.png" alt="Bot" class="enemy-avatar" />
+
+        <div class="enemy-info">
+          <h2>Bot</h2>
+        </div>
+      </div>
+
+      <!-- CARTAS DO ROBÔ -->
+
+      <div class="enemy-cards">
+        <div class="enemy-card"></div>
+        <div class="enemy-card"></div>
+        <div class="enemy-card"></div>
+        <div class="enemy-card"></div>
+        <div class="enemy-card"></div>
+      </div>
+    </section>
+
+    <!-- CENTRO -->
+
+    <main class="battlefield">
+      <div class="play-area">
+        <h3>Você jogou</h3>
+
+        <div class="played-card">
+          <img src="./images/card-back.png" alt="" id="playerPlayedImage" />
+        </div>
+      </div>
+
+      <div class="battle-result">
+        <h2 id="roundResult">Escolha sua carta</h2>
+
+        <p id="effectText">Efeitos especiais aparecerão aqui</p>
+      </div>
+
+      <div class="play-area">
+        <h3>Robô jogou</h3>
+
+        <div class="played-card">
+          <img src="./images/card-back.png" alt="" id="botPlayedImage" />
+        </div>
+      </div>
+    </main>
+
+    <!-- MÃO -->
+
+    <section class="player-hand">
+      <!-- PEDRA -->
+
+      <div class="game-card pedra" data-choice="pedra">
+        <div class="card-top">🪨</div>
+
+        <div class="card-center">
+          <img src="./images/icon-rock.svg" alt="" />
+        </div>
+
+        <div class="card-bottom">
+          <p>Pedra</p>
+          <small>Blindagem</small>
+        </div>
+      </div>
+
+      <!-- PAPEL -->
+
+      <div class="game-card papel" data-choice="papel">
+        <div class="card-top">📄</div>
+
+        <div class="card-center">
+          <img src="./images/icon-paper.svg" alt="" />
+        </div>
+
+        <div class="card-bottom">
+          <p>Papel</p>
+          <small>Escudo</small>
+        </div>
+      </div>
+
+      <!-- TESOURA -->
+
+      <div class="game-card tesoura" data-choice="tesoura">
+        <div class="card-top">✂️</div>
+
+        <div class="card-center">
+          <img src="./images/icon-scissors.svg" alt="" />
+        </div>
+
+        <div class="card-bottom">
+          <p>Tesoura</p>
+          <small>Ataque rápido</small>
+        </div>
+      </div>
+
+      <!-- LAGARTO -->
+
+      <div class="game-card lagarto" data-choice="lagarto">
+        <div class="card-top">🦎</div>
+
+        <div class="card-center">
+          <img src="./images/lagarto.png" alt="" />
+        </div>
+
+        <div class="card-bottom">
+          <p>Lagarto</p>
+          <small>Roubo</small>
+        </div>
+      </div>
+
+      <!-- SPOCK -->
+
+      <div class="game-card spock" data-choice="spock">
+        <div class="card-top">🖖</div>
+
+        <div class="card-center">
+          <img src="./images/spock.png" alt="" />
+        </div>
+
+        <div class="card-bottom">
+          <p>Spock</p>
+          <small>Reflexo</small>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/game.js"></script>
+  </body>
+</html>

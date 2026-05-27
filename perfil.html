@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Perfil | Cardverse</title>
+
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/perfil.css" />
+  </head>
+
+  <body>
+    <section class="profile-screen">
+      <div class="profile-card">
+        <h2>Escolha seu avatar</h2>
+
+        <div class="avatar-list">
+          <div class="avatar-option selected">
+            <img src="./images/avatar1.png" alt="" />
+          </div>
+
+          <div class="avatar-option">
+            <img src="./images/avatar2.png" alt="" />
+          </div>
+
+          <div class="avatar-option">
+            <img src="./images/avatar3.png" alt="" />
+          </div>
+
+          <div class="avatar-option">
+            <img src="./images/avatar4.png" alt="" />
+          </div>
+        </div>
+
+        <div class="nickname-area">
+          <label for="nickname"> Nome do jogador </label>
+
+          <input
+            type="text"
+            id="nickname"
+            placeholder="Digite seu nome..."
+            maxlength="12"
+          />
+        </div>
+
+        <button class="start-match-btn" id="startMatchButton">
+          Iniciar Partida
+        </button>
+      </div>
+    </section>
+
+    <script src="./js/perfil.js"></script>
+  </body>
+</html>
